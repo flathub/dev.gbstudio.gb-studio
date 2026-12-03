@@ -27,8 +27,8 @@ modules:
       - install -Dm644 dev.gbstudio.gb-studio.metainfo.xml -t $FLATPAK_DEST/share/metainfo
     sources:
       - type: file
-        url: https://github.com/chrismaltby/gb-studio/releases/download/v4.3.2/gb-studio-linux.AppImage
-        sha256: 12f23e878974fbfcb97ac690131567a42c50f267d090a39e2c398e88b86958e0
+        url: https://github.com/chrismaltby/gb-studio/releases/download/v4.3.3/gb-studio-linux.AppImage
+        sha256: a379581143bd5e669e519bc22b0b11261acefdb37ccfbc08703a838c1fe2a07f
         x-checker-data:
           type: json
           url: https://api.github.com/repos/chrismaltby/gb-studio/releases/latest
